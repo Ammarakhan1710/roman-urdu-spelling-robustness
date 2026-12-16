@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+matplotlib
+# GPU experiments only (XLM-RoBERTa, zero-shot model)
+torch
+transformers
+accelerate
