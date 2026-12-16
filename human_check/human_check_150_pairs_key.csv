@@ -1,0 +1,151 @@
+﻿id,dataset,method,gold_label,original,changed
+1,UCI,dictionary,positive,mujhe buhat faida hoa hai,mujhe buhat faidaa huaa hye
+2,UCI,rule-based,negative,is ke bad nagar nagar ki khaak chaante rahe,is ke bad ngar nagar ki khaak chaante rahe
+3,RUWV-NSR,rule-based,positive,anaya ka attitude buhut hai har eyes is so beautiful,anaia ka attituday boohut hay har eies is so beautyful
+4,RUWV-NSR,rule-based,neutral,yai report to abhi aai..hamary nabi slw.ne 1400saal phaly hi bata diya,iai rport to abbhi aai..hamary nabi slw.ne 1400saal phly hi bataa diya
+5,UCI,rule-based,neutral,express i like this picbotter sohail ahmed chandio-=[ onlybot_top ]=-,ayxpress i like thiss picbotter sohaeel ahmed chandio-=[ onlybot_top ]=-
+6,RUWV-NSR,dictionary,negative,shitan ki olad harami nasal ka keera,shitan ki oulad harrame nasl kaa keera
+7,RUWV-NSR,rule-based,negative,or koe kaam nahi kya tum logo ko jyda rubika banne ki koe shish mat karo,or koe kaam nahi kyya toom logo ko jyda rubiki banne ki koe shsh mat karro
+8,UCI,rule-based,positive,haseen dost abtuo raat bhi achi khasi ho chali hay,haseen dst abtuo raaat bhi achi khasy ho chalii hay
+9,RUWV-NSR,dictionary,negative,: fire brigade mangva dy to angaron par hai armaan:p,: fire brigade mangva de tu angaaro paar hye armaan:p
+10,RUWV-NSR,dictionary,very negative,kargl nawaz shareef ny america ky kahni par india ko deya,kargl nwaz sharef ne america k kahine paar india ko dya
+11,UCI,dictionary,positive,"bilquis edhi , pakistan bhar mein khososi tor se uraton aur bachon ke mamlat sanbhalti hain.","bilquis edhi , pakistan bhar mein khososi torh se oraton orr bachoon ke mamlat sanbhalte hain."
+12,UCI,dictionary,negative,allah ko yaad kar k naik bannay k bjay apna tamasha bana rahy hen . allah hidayat da,allah ko yadd krr ky neak bannay kay bjay appna tmasha bna rahay henn . allah hedayat da
+13,RUWV-NSR,dictionary,negative,agrapbhi saiasat karnay lagy ho to log mayous hojaygy,agrapbhi syasat karny laingay ho toh loog mayous hojaengy
+14,UCI,dictionary,neutral,"film mein ba awaaz e buland jumley bolte hain, jab ke tv par dheema andaaz hota hai","film mein baa aawaaz e buland jumlay bolte hain, jabh ke tv parr dheema andaz hoota hy"
+15,RUWV-NSR,dictionary,neutral,yai galat baat hai ismay rahul gandi ka comedy video nahi hai,ye ghalat baat hay isme rahul gndi kaa comedy video nai hye
+16,RUWV-NSR,rule-based,negative,subey bhar or qabaili elaqaa jaat se 170 se zaid afghan paish imamon ko mulk badar kya gandapur qatil,subey bhr or qabaaili elaqaa jaat se 170 se zaid afghan paish imamon ko moolk badar kia gndapur qatil
+17,UCI,rule-based,positive,keep it up pia its good for friendly environment,keep it up piia eets good foor fryendly enwironment
+18,UCI,dictionary,positive,iss ke baad jhangir khan ke walid roshan khan aur bhai torsam khan kamyabian hasil kein te rahe,iss ke baad jhangir khan ke waalid rushan khan our bhaee torsam khan kamyaben haasil kein te rahee
+19,RUWV-NSR,rule-based,positive,new delhi bharat main chand nazar agaya kal eid hogi qatil,new delhi bharatt main chhand nazar agayaa kall eid hogee qatil
+20,RUWV-NSR,rule-based,very positive,wah kya andaza lagaya han zabardast qatil,wahh kyaa andaza lagaya hann xabardast qatyl
+21,UCI,rule-based,negative,khusre ko band karo fori. ye bohat chawl ha,khsre ko baand karo fori. ye bohaat chawl ha
+22,UCI,rule-based,positive,javed miandad kay musalsal umda kar kardagi ne rang dekhaya aur 1975 ka world cup ka liye inhe team mein shamil karliya gaya,javed miandad kaay moosalsal umda kar kaardagi ne rangg dekhaya aur 1975 ka world cuup ka liye inhah tayam meeen shameel karliya gaya
+23,RUWV-NSR,dictionary,very positive,"allah usko khush rakhe, salamat raakhi","allah osko khushhh rakhe, sallamat rakhi"
+24,UCI,dictionary,positive,is film mein mala begum ne itne khubsorat geet gaye ke aaj bhi logon ko bhale lagte hain,es film mein mala begum ny inti khubsurt geet gayein ke ajj bhi logoon ko bhale lgti hein
+25,UCI,dictionary,positive,sir bilashuba aap jannat ma jaye ga,sir bilashuba app janaat maa jaye gaa
+26,UCI,rule-based,neutral,jtna kal ghoomo gyin to iphone ahee jyin ga ahahaha rides amount mai.,jtnaa kaal ghoomo gyin to iphone ahee jyn ga ahahaha rydes amount mai.
+27,UCI,dictionary,negative,sitm wahi hy sitmgr badlty rehty he,sitm wohi hai sitmgr badlty rehty he
+28,UCI,rule-based,neutral,1995 se 2003 tak ppp overseas ke sadar rahe,1995 se 2003 taak ppp oversayas ke sdar rahe
+29,UCI,dictionary,positive,duoan main yad rakhay ga,duoan men yaad rakahy gaa
+30,UCI,rule-based,positive,maa shallah subhan allah bhot khub,maa shallh subhan allah bht khub
+31,UCI,rule-based,negative,kathoo bhae bhabhi to ghar me ghusne nahi de gi ye beta wari kahan se aagaya,katho bhae babhi to ghar me ghusne nahi de gi ye bayta wari kahan se agaya
+32,UCI,dictionary,positive,"mujhe yaqeen hai ke jo log mazboot ikhlaqi iqdaar rakhte hain, wo aise logon ki zaroor himayat karenge","mujhe yakin hy ke joo loug mazboot ikhlaqe iqdaar rkhti hain, woo aise logo ki zarror hamayt karenge"
+33,RUWV-NSR,dictionary,negative,anaya gussy main saanf lagte hai,anaya gussy men saanf lgtii hye
+34,UCI,dictionary,positive,scheme33 ka rihaishi plot baichna chahain to mukamal aitamad k sath rabta karain,scheme33 kaa rehaishe plot baichna chahein tuu mukamal etemad ky saaath rabita karaey
+35,RUWV-NSR,dictionary,neutral,dislike karni wale burger boyz hain,dislike kerni wli burger boyz haen
+36,RUWV-NSR,dictionary,negative,"admin galat batain share na kya kro, namaz faraz hai aor is ma koe dikhwa han hi nhe","admin ghalt baaten share n kea kro, nimaz farz hy aor es maa koie dikhwa ha hi nhe"
+37,RUWV-NSR,dictionary,positive,hahahhaha ji jee aisa hi hai qatil,hahahhaha jee ji aesa hi hay katil
+38,RUWV-NSR,rule-based,very positive,gajab bhai kya drama banaya hai heart touching,gajab bhaai kyaa draama banaya hai heart touching
+39,RUWV-NSR,rule-based,neutral,kya kamal kardeya rangers ny 1 din main tang ok kardi,kya kamaal kardeya rangayrs ny 1 dyn main tanng ok kaardi
+40,UCI,rule-based,positive,hamain allah ko capital a se likhna chahiye.agar uk 1 saal rehne ke baad bhi nahi hue to hamain apne spelling theek karne chahiye,hamaeen allaah ko capital a se likna chahiye.agar uk 1 saal rehne ke baad bi nahi hooe to hamain apnee spelling theek kaarne chahiyee
+41,UCI,rule-based,negative,sala. h nusrat javed ko jo tv pr is kutte ko apne samne berdasht krta reha,sala. h nusratt javed ko jo tv pr is kuttee ko aapne saamne berdashht krtah reha
+42,UCI,rule-based,neutral,sir hashim: i main abhi aap hi ko dhoond raha tha.,siir hashim: i maain abhi ap hi ko dhund raaha tha.
+43,UCI,rule-based,negative,rawalpindi pmln pti karkno me tasadum firing 7afrad zakhmi,rawalpindy pmln pti karkno me tasadoom firing 7afrad zakhmi
+44,UCI,rule-based,negative,sony waly pagal hu chuky hy. ..baqi ap lud samjdar ho..,soni waly pagal hu chuky hy. ..baqi ap lood samjdar ho..
+45,UCI,dictionary,positive,duwon main yad rhke ga,duwon men yadd rhke gaa
+46,RUWV-NSR,dictionary,negative,bc to ny jo ani dali hui han mujhy pata han,bc tu ne joo ani dale hui hn mujy pta ha
+47,RUWV-NSR,dictionary,neutral,ayeza khan my wife janam janam ka saath hai nibhany ko kai kai baar mene janam liye,ayeza khan my wife janm janm kaa sath hy nibhani ko kai kai bar mene janum liye
+48,RUWV-NSR,rule-based,neutral,sab ki prices bata dain,sab ki prices bate dan
+49,UCI,dictionary,negative,wallah. ye to chittion ko kala kr k khara kia wa h.,wallah. yai tuu chittion ko kalaa kaar ky khura kiya wa h.
+50,RUWV-NSR,rule-based,negative,guys plz beggers or workers (taxi driver) ko mat darao unka roz ka kaam hota hai waha par......ï»¿,guis plz beggers or woorkers (taxi driver) ko mat darao unka roz ka kaam hota hai wahi par......ï»¿
+51,RUWV-NSR,rule-based,negative,dunya chand ty poonch gai . asi haly any dye perchy lagy aa ...,dunyaa chhand ty poonch gai . asy hally any dye perchy laagy aa ...
+52,RUWV-NSR,rule-based,very positive,sab se mehngi bikny wale team karachi ary group ky salman iqbal ny 25lakh dollar me khared li,saab se mehngy bykny wale tam kaarachi aary group ky salmn iqbaal ny 25lakh dollar me khared li
+53,UCI,dictionary,neutral,jis mein 57 afraad halaak aur 101 zakhmi hue.,jiss mein 57 afrad halaq orr 101 zakhme hue.
+54,RUWV-NSR,rule-based,negative,temperature adjuster nahi hai is me bohot garam ho jata skin jalny lagte mare pas tha yai,temperature adjuster nahi haee is me bohot garamm ho jata skin jalnny laagte mre paas tha yai
+55,UCI,rule-based,neutral,is silsile mein notification jari kar diya gaya hai,is silsile meeen notification jari kar diya gaya hai
+56,UCI,dictionary,negative,waise yeh mera dialogue nhi tha roza kharab na karo mera,wase ye mara dialogue nae thaa rozah kharaab n kro mara
+57,RUWV-NSR,rule-based,positive,apko kise na kha itna lamba parcha send karo,aapko kyse na khaa itna lamba prcha send karo
+58,RUWV-NSR,rule-based,negative,mam lgtaapsbhiapko usi karna band krva dengi,maam lgtaapsbhiapko usi karna band krva dengy
+59,RUWV-NSR,dictionary,negative,mam irum ap donon sab pe comments karti hain,mam irum aaap donon sabb pe comments krti hein
+60,RUWV-NSR,rule-based,positive,awam check karo maze la rahe,awam chheck karo maze la rahay
+61,RUWV-NSR,dictionary,negative,thandi murgi hogi ye . mot ko maasi kahni wale baat hai,thandi murgi hogi yai . mot ko maasi kahine wle baat hy
+62,UCI,rule-based,neutral,pata krien nakis tarah ke bhai hain?,pata krien nkis tarah ke bhai hain?
+63,UCI,dictionary,neutral,jab ke tv par use sirf apne jumlon aur harkaat o saknat se shokh o chanchal nazar aana hoga,jb ke tv pr usi seraf apni jumloun our herket oo saknat se shokh ohh chanchil nazr aana huga
+64,UCI,rule-based,neutral,jab sukhur se news paper “ al ameen ” jari hua to wo us ke editor 1925 se 1928 tak rahe,jab sukhur se nws papayr “ al ameen ” jarri huaa to wo us ke editor 1925 se 1928 taak rahe
+65,RUWV-NSR,dictionary,positive,hazrat ed me namaz mastoorat nay parhnay jana sahi hay,hazrt ed me nimaz mastoorat nayi parhny janaa sahe hai
+66,RUWV-NSR,rule-based,negative,qatil lol koe or nahi mila,qaatil lool koe or nahi mila
+67,UCI,dictionary,neutral,pir ali mohammed rashdi ne 1941 mein karachi se angrezi zaban mein haftawar “muslim voice” jari kiya,pir ali mohammed rashdi ny 1941 mein karachi se angraizi zuban mein haftawaar “muslim voice” jarri kaya
+68,RUWV-NSR,dictionary,positive,sab sy zyada zoraot is pagal ko ha... sico,sub saey zeyada zoraot es pghal ko ha... sico
+69,RUWV-NSR,dictionary,very negative,haram ka both munira masatri too,hram kaa both munira masatri too
+70,UCI,rule-based,positive,"tamam preshanian dor ho jaen, dua frma den.","tmam preshanyan dor ho jaen, duaa frma den."
+71,UCI,dictionary,positive,aoa mary lya dua karna allah mary duaon ko qabool farmaya ameen thanks,aoa mry leyea dua kerna allah mery duaon ko kabool frmaya aamen thanks
+72,RUWV-NSR,rule-based,negative,bilkul paisy bardad koii acha response nh miltaaa yahan sa,bilkul paisy bardd koii accha reesponse nh miltaaa yahan sa
+73,UCI,rule-based,negative,sirf nawaz is mulk ki theek ker sakta,sirf naawaz is moolk ki thek kayr sakta
+74,RUWV-NSR,dictionary,negative,jaisa leader waise he supporters,jesa leader waisi he supporters
+75,RUWV-NSR,rule-based,negative,quota bhi hona chahiye or aam intekhabat mei baqi shehrion ki terhaan azadi honi chahiye.,quota bhii hona chaheeye or aaam intaykhabat mei baaqi shehrionn ki terhaan azadi honi chahiye.
+76,UCI,rule-based,neutral,karachi mein chpte barhe accidents mein guzishta 1 saal ke dauran 644 afraad halaak aur 7461 zakhmi hue.,karachi mein chpte barhe accydents main goozishta 1 saal ke dauraan 644 afraad halak aaur 7461 zakhmi hue.
+77,UCI,dictionary,neutral,1944 ke all india champion ship ke fathe ab almi squash mein apna sikka jama baithe thay,1944 ke all india champion ship ke fathe abh aalime squash mein appna sikka jamaa bathi thy
+78,RUWV-NSR,dictionary,positive,bohat bura hun na ma,bohat bura hu naa maa
+79,RUWV-NSR,rule-based,neutral,lagha ke daikh lo jo hisaab tum ko ata ho mujhe ghatake ginti me rahe nahi sakta qatil,laghaa ke daikh lo jo hisaab toom ko ataa ho moojhe ghatake ginti me rahe naha saakta qatyl
+80,RUWV-NSR,dictionary,positive,pakistan ka lafz ek alehda muslim watan ke liye sab se pehley choudhry rahmat ali ny 1933 main istaimal kya,pakistan kaa lafiz ak alhayda muslim watn ke liye sb se pehley choudhry rahmet ali ne 1933 men istamal kea
+81,UCI,rule-based,neutral,hahhahahahhahahhahhahah tum shor mcha du k hm sara ki frndx hain,hahhahahahhahahhahhahah toom shor mchha du k hm sra ki frndx hayn
+82,UCI,rule-based,negative,lanat ho is dozakh ky kuty par,laanat ho is doxakh ky kuty parr
+83,RUWV-NSR,dictionary,positive,mix wala scene fit hai,mix walla scene fit hye
+84,RUWV-NSR,dictionary,negative,us ny apni baap se jhagra karni ke bajhay soch liya tha.,os ney apne baap se jhagraa kerni ke bajae souch liyaa tha.
+85,RUWV-NSR,rule-based,neutral,ankhein phar kar acting karahai han yai,ankhayin phaar kar acteeng karahai haan yai
+86,UCI,rule-based,negative,crane hadsay k baad bin laden company ku mazeed kaam na milnay ka imkan sath uhdaydaron k mulk chornay pr pabandi aiad,crane hadsay k baad byn laden coompany ku mazayed kaam na milnay ka imkan sath uhdaydaron k mulk chornai pr pbandi aiad
+87,UCI,dictionary,negative,jigar ki rasoli ki wajah se 7 september 2004 ke roz in ka inteqaal hua,jiggar ki rasoli ki waja se 7 september 2004 ke rooz ian kaa inteqaal hoa
+88,RUWV-NSR,rule-based,positive,qatil bemuhar aamiriyat ko lagam dene ki ehmiyat barhne lage,qatil bemuhaar aamirriyat ko lgam dne ki ehmmiyat barhne laage
+89,UCI,dictionary,negative,yr jo hm kry wo asan jo tm kru wo mushkil ye kaha ka hai insaaf :d lol,yar joo hum kryn woo asn joo tum karu who mushkil yai kahaa kaa hye insaf :d lol
+90,UCI,rule-based,negative,dkhlo bht bri zemadari hapny jesa dhundhna roz ki ik choclate,dkhloo bt bree zemadari hapny jesa dhundhney rooz ki ik choclaate
+91,UCI,rule-based,positive,allah pak inko hamesha salamat rakheyameeeeeeeeeeen,allahh paak ynko hamesha saalamat rakheyameeeeeeeayeeen
+92,RUWV-NSR,rule-based,positive,"salam alekum, bhaiyon kya haal hai kaise chal rahe hai apki din sab khairiyat hai","salam alekum, baiyon kya haal haai kaiise chal raahe hai apki dinn sab kheriyat hay"
+93,UCI,rule-based,neutral,meri taraf se aunty ko thanks,meri taraf se aoonty ko tanks
+94,RUWV-NSR,rule-based,negative,"karachi ky tamam elaiko korangi, golimar, maler, new karachi, fb area, nazimabad gizri ky tamam karachi main mqm ka tooti bolnay laga","karachey ky taamam elaaiko korangi, golimar, maler, new karachi, fb area, nazeemabad gizry ky tamam karaachi main mqm ka tooti bolnai lageh"
+95,UCI,rule-based,positive,uper waly portion will always welcome them😂,uper waly portyon will always welcomay them😂
+96,UCI,dictionary,negative,tahum in ki kuch films nakaam bhi hui hain,taahum en ki kch films nakam bhi hui hian
+97,RUWV-NSR,rule-based,positive,pakistani cricket team nay 1992 main imran khan ki qayadat main kheltay huwy 5 wein cricket world cup jeeta,pakistani cricket tem nai 1992 main imran khan ki qayadat maeen khltay huwy 5 weyn crickayt world coop jeeta
+98,RUWV-NSR,rule-based,neutral,koe or hero nahi mila tha,koe or hro nahi mila tha
+99,UCI,dictionary,neutral,psl 4 ma inhsllah ak match bi beat hwy begair jeety gi lahore ...,psl 4 maaa inhsllah ek match bi beat huvy begair jeettey jii lahore ...
+100,RUWV-NSR,dictionary,very negative,dil ko gehrayion se lanat hoappr,dil ko gehrayion se lanatttt hoappr
+101,UCI,dictionary,neutral,pakistan ki taraf ke ye karnama sirf intikhab alam ne hi anjam diya hai,pakistan ki taraff ke yeah kaarnama seraf intikab aalam ney hi anjaam diya hye
+102,UCI,rule-based,positive,buhat kamal ki product hai or flavour tou allaaaaa hai.,buhat kamal ki product hay or flavour tou allaaaa hai.
+103,UCI,dictionary,neutral,hrha h esa ya sb ata h,hrha hye isa yaa sabb atta hye
+104,RUWV-NSR,rule-based,negative,bakwas larki pore make up material hai,bakwas larki pore maake up material hai
+105,RUWV-NSR,dictionary,very negative,ap ky saath ghalat/bura hona ap ko maut ki yaad delaata hai.,app kay saaath ghalat/bura honaa app ko maut ki yadd delataa hai.
+106,UCI,dictionary,neutral,yai ishara mera jis ki taraf hai usay may nay mention nai kiya 😂,ye ishaara mra js ki taraff hye osay may nayi mention nahi kea 😂
+107,RUWV-NSR,rule-based,positive,or outsource kartay waqat rishwat khanay ka faisala,or outsooorce kartay vaqat rishvat khanai ka faisalay
+108,RUWV-NSR,rule-based,positive,hello. apni details hamain supportpar email kijeay ta ky apki bahter rehumaai ki ja sakay.,hello. apni detaails hamayn supportpar aymail kijeay ta ky apkii bahter rehumaay ki ja sakay.
+109,UCI,dictionary,positive,aik taraf in ke siyasi pirokaron ki tadad lakhon mein hai to dosri janib mazhabi halqon mein bhi in ka barha asar o rasookh the,ak traf en ke syasi pirokaron ki tadaad laakhon mein hay tuu dosri jnib mazhabi halqoon mein bhi inn kaa barha asaar oh rasookh thi
+110,UCI,rule-based,neutral,zabardast. aor baz ghaddar to is kiliy hokomat aati hi wazarat diniy ki batiy karti hai,zabardast. aoor baz ghaddar to is kiliy hokmat aaty hi wazaraat diniy ki batiy karti haii
+111,UCI,dictionary,positive,normal h. ik brush bht acha h iska. machine quality wise achi h.,normal h. ak brush boht achha hay iska. machine quality wasi aachhee h.
+112,UCI,dictionary,positive,ye chahy ap meri zid samjhen ya nalaiqi magar mujhy aony faisly per koi pashemani nahen hai,yeah chahay aaap meri zidd samjhay yaa nalaiqi magr majhe aony faisley peer koiii pushemani nahen hye
+113,UCI,dictionary,negative,tym nikal k milo..logo ko judge krna h😅,tym nikl ky milo..logo ko judge krnaa h😅
+114,RUWV-NSR,dictionary,positive,citynews021 ki janib se kamyab security iqdamat per police rangers ko khiraaj e tehseen,citynews021 ki jnib se kaamyab security iqdemat peer police rangers ko khiraj e tehseen
+115,UCI,dictionary,neutral,ghreeb k ghr subh kia pkky ga??,gareb ky ghar subh kiya pakay ga??
+116,RUWV-NSR,dictionary,positive,sir apse bohot umeedein hen sir,sir apse bohoat umeedain henn sir
+117,RUWV-NSR,dictionary,neutral,pata nahi kyun yai gana baar bar kyun sunta hun main jaise mano dil me bas gaya ho,pta nahe kyo yeah gaana bar br kyon sunta honn mai jaisi mano dil me bas guya ho
+118,UCI,rule-based,neutral,agarcha farooq sheikh us waqt law college he mien zer e taleem the,agarccha faruq sheikh us waqt law collegay he mien zerr e taleem the
+119,RUWV-NSR,dictionary,very positive,bilkul muft hasil karen qatil,bilkull muft hasiil karein katil
+120,UCI,rule-based,positive,"sub din main angreizi bolta ta, liken abhi, mera hotel kamra se, main urdy likh raha hoon. mujhe maaza aya!","subb din main angreixi boltaa ta, leeken abhi, mayra hotel kamra se, main urdy likh rha hoon. mujhe maazaa aya!"
+121,RUWV-NSR,dictionary,very positive,mashallah iqraar bhai bohot pyary lag rhy hnap,mashalah iqrar bahi boht pyary lug rhy hnap
+122,RUWV-NSR,rule-based,negative,bhai tery to dono chezain barbad han,bhai tery to dno chezaeen barbd haan
+123,RUWV-NSR,dictionary,positive,salam hazrat sahab duao main yaad rakhy ji,slam hazrt sahb duao men yadd rukhay g
+124,UCI,dictionary,positive,allah tallah hama b aisa hi banda da 😂😂😂😂,allah tallah hama dadaa aesa hi bnda da 😂😂😂😂
+125,UCI,rule-based,negative,un pr 1 arab r s curropti0n ka ilzam hy,un pr 1 arrab r s curropti0n ka ilzam hy
+126,RUWV-NSR,dictionary,neutral,"apna address bhejo, ab jamadaar ko baijh denge","appna address bhejo, abb jamadaar ko bhaij denge"
+127,UCI,dictionary,neutral,jidon teri baji razi ho jawe,jidon tere baji raze ho jawe
+128,RUWV-NSR,dictionary,very positive,humry mulk main bohot talent hai but we don't haawi proper platforms,humry mulk men bahhot talent hay but we don't hawi proper platforms
+129,RUWV-NSR,rule-based,negative,yai to hamara haal tha paperz me qatil,yaee to hmara hal tha papayrz me qatil
+130,RUWV-NSR,dictionary,negative,zindagi briii tuff hai yar hum subky to ðÿ,zidagi briii tuff hy yaaar ham sbki tu ðÿ
+131,RUWV-NSR,rule-based,neutral,or jis ka naam imrana ho us ky liye qatil kiaaaa,or jis ka nam imrana ho us ky liye qatil kiaaaaa
+132,RUWV-NSR,rule-based,very positive,thank you.. the video hans been uploaded..do check it out qatil,thnk you.. thay veedeo hns been uploaded..do chck it ooot qatil
+133,RUWV-NSR,dictionary,very positive,allah amyader maf kore din allah amyader 5 oyakto namaj porar toufiq din allah huma ameen,allah amyader maaf kore din allah amyader 5 oyakto namaj porar toufiq din allah humma aamen
+134,RUWV-NSR,dictionary,positive,jo ab b noon ky hain...unka allah e hafiz,joo abh dadaa noon kay hain...unka allah e haafiz
+135,UCI,dictionary,neutral,achaa tou ye drama hy,achaa tou yeah drama hay
+136,RUWV-NSR,dictionary,positive,miyan sahab ny kaha ke main kaseer raqam se ek mashjid tameer karni ka khahish mand hun,miyan sahib ney kahaa ke men kaseer rakam se aik masjid tamer kerni kaa khawaish mand honn
+137,UCI,dictionary,positive,basa hy kon tairy dil mein gull e badan ay dard,basa hye koun tairy dil mein gul e badn aiyeine darrd
+138,UCI,dictionary,positive,bas galat vote na daal dena mulk ka sawal ha,bas glat vote n dal dainaa mulk kaa swal hn
+139,RUWV-NSR,rule-based,very positive,love you too my honay ðÿðÿ,love you too my hony ðÿðÿ
+140,UCI,rule-based,negative,hahahah bs ab khatam wo meray liye :0,hahahah bs ab khatam wo meraay liiye :0
+141,RUWV-NSR,rule-based,positive,is gane ny mare fellings he,is gane ny maree fayllings he
+142,UCI,rule-based,neutral,han aap tou agay hotay ho q acha nevermind..jk bro.,haan aap tou agay hotaay ho q acha nevermind..jk bro.
+143,UCI,dictionary,neutral,ye dkho yh tabdeli hai....,yeh dkho yh tabdeele hai....
+144,RUWV-NSR,dictionary,negative,"waldiyat ke khani main martin edward mortenson ka naam darj tha, lekin is ka pata namaloom tha","walidyat ke khane mai martin edward mortenson kaa nam darj tha, laiken es kaa pta namalom thaa"
+145,RUWV-NSR,rule-based,neutral,madam vo ghali dege agar unhi nahi khani diya to,madam vo ghaali dege agar unhi nahi khani diya to
+146,UCI,rule-based,neutral,naw tra b yehi hai,naw tra b yehee hai
+147,UCI,rule-based,neutral,primary ka imtehan ap ne “naaka kalan” se hi pass kiya,prrimary ka imtehan ap ne “naaka kalan” se hi pass kyya
+148,UCI,dictionary,positive,1973 mein hyderabad mein new zealand ke khilaf 138 runs aur 7 wicketen lena bhi intikhab alam ko nahi bhulta,1973 mein hyderabad mein new zealand ke khaylaf 138 runs aaur 7 wicketen lyna bhi intikab aalm ko nae bhulta
+149,RUWV-NSR,dictionary,very negative,or zawaal main na shukrri qatil,our zawal mai naa shukrri qatel
+150,RUWV-NSR,rule-based,neutral,or hamari zindagi #meerasim hai jo puri #terebin ki team mil kar hamse hmari zindagi chhine laina chati hai...@hirasoomro_official,or hamaree zindagi #meerasim haee jo poori #terebin ki team mil kar hamse hmari zindagi chhiine layna chati hai...@hirasoomro_official
